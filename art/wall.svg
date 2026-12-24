@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(22 26) rotate(-8 35 30)"><path d="M8 6h54c5 0 8 3 8 8v22c0 5-3 8-8 8H34L20 58V44H8c-5 0-8-3-8-8V14c0-5 3-8 8-8Z"/><path d="M19 26h1M35 25h1M51 26h1" stroke-width="7"/></g>
+<g transform="translate(160 20) rotate(12 30 30)"><circle cx="30" cy="30" r="28"/><path d="M20 20h1M38 17h1M30 32h1M44 34h1M20 42h1M36 46h1" stroke-width="6"/></g>
+<g transform="translate(296 18) rotate(-10 40 40)"><path d="M6 12c14-8 26-6 36 4 10-10 22-12 36-4v48c-14-8-26-6-36 3-10-9-22-11-36-3ZM42 16v47M16 24c6-3 11-2 16 1M16 36c6-3 11-2 16 1M53 25c5-3 10-4 16-1"/></g>
+<g transform="translate(92 122) rotate(14 25 35)"><path d="M4 14c2-18 40-20 40 4 0 18-20 16-20 34M24 66h1" stroke-width="6"/></g>
+<g transform="translate(222 120) rotate(-6 36 36)"><path d="M36 2l9 22 24 2-19 15 7 23-21-13-21 13 7-23L3 26l24-2Z"/></g>
+<g transform="translate(344 132)"><path d="M6 4h40v8H6ZM12 12h28v36H12ZM6 48h40v8H6ZM12 20l28 5M12 29l28 5M12 38l28 5M40 40c14 4 2 20 16 24"/></g>
+<g transform="translate(16 224) rotate(-14 40 20)"><path d="M4 36 76 6M4 36c4 4 9 3 13-2M10 32c-14 14 6 26 14 14s18 2 10 12"/></g>
+<g transform="translate(152 232) rotate(8 30 30)"><path d="M10 28 6 4l18 12h14L56 4l-4 24c4 22-12 30-21 30S6 50 10 28ZM22 32v5M40 32v5M27 43l4 3 4-3"/></g>
+<g transform="translate(292 236) rotate(8 30 30)"><path d="M18 46c-14-12-16-44 14-44s28 32 14 44v8H18ZM20 62h24M24 70h16M26 40l-4-14 10 6 10-6-4 14"/></g>
+<g transform="translate(72 330) rotate(10 30 30)"><path d="M18 48V8l34-6v38M18 18l34-6"/><circle cx="10" cy="49" r="8"/><circle cx="44" cy="41" r="8"/></g>
+<g transform="translate(204 338) rotate(-8 40 26)"><path d="M4 8h72v44H4ZM4 18h72M4 42h72M16 8v10M30 8v10M44 8v10M58 8v10M16 42v10M30 42v10M44 42v10M58 42v10M34 24l14 6-14 7Z"/></g>
+<g transform="translate(344 330) rotate(12 20 30)"><path d="M10 60 6 48 34 4l12 8-28 44ZM30 10l12 8M8 48l10 8"/></g>
+</svg>
