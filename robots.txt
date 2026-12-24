@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://peet-ornthong.github.io/sitemap.xml
